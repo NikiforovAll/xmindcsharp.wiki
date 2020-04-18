@@ -8,9 +8,9 @@ This project is intended to generate `.xmind` files to create diagrams in XMind
 
 ### Workbook
 
-[] load workbook
-[] edit workbook
-[] save workbook
+* [ ] load workbook
+* [ ] edit workbook
+* [ ] save workbook
 
 ### Sheet 
 
