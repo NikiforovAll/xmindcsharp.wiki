@@ -14,12 +14,16 @@ This project is intended to generate `.xmind` files to create diagrams in XMind
 ### Diagnostics/Logging
 * [ ] add logging/tracing capabilities
 
+### IO
+
+* [ ] redesign how output configuration works, relative path vs absolute path handling. S
+* [ ] BUG: remove redundant files when zip is created, use temporary folder accessed by the user
+
 ### Workbook
 
-* [ ] load workbook
-* BUG: remove redundant files when zip is created, use temporary folder accessed by the user
+* [ ] load workbook, async load?
 * [ ] edit workbook
-* [ ] save workbook
+* [ ] save workbook, async save?
 
 ### Sheet 
 
