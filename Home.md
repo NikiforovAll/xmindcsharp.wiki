@@ -16,8 +16,8 @@ This project is intended to generate `.xmind` files to create diagrams in XMind
 
 ### IO
 
-* [ ] redesign how output configuration works, relative path vs absolute path handling. S
-* [ ] BUG: remove redundant files when zip is created, use temporary folder accessed by the user
+* [x] redesign how output configuration works, relative path vs absolute path handling.
+* [x] BUG: remove redundant files when zip is created, use temporary folder accessed by the user
 
 ### Workbook
 
